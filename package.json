@@ -1,0 +1,11 @@
+{
+  "name": "cl-4",
+  "version": "1.0.0",
+  "description": "Seeded procedural clouds and skies. One recipe renders the same sky in the browser, CLI and MCP server. Zero dependencies.",
+  "main": "src/cl4.js",
+  "bin": { "cl4": "src/cli.js" },
+  "scripts": { "start": "node src/cli.js serve", "test": "node --test" },
+  "keywords": ["procedural", "clouds", "sky", "generative-art", "noise", "seeded", "mcp", "zero-dependencies"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
