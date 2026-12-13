@@ -1,0 +1,14 @@
+{
+  "seed": "golden-harbour",
+  "palette": "golden",
+  "coverage": 0.52,
+  "softness": 0.34,
+  "scale": 2.6,
+  "octaves": 6,
+  "warp": 0.7,
+  "layers": 2,
+  "sunX": 0.38,
+  "sunY": 0.74,
+  "width": 1280,
+  "height": 720
+}

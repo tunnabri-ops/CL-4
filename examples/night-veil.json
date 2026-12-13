@@ -1,0 +1,14 @@
+{
+  "seed": "quiet-night",
+  "palette": "night",
+  "coverage": 0.5,
+  "softness": 0.52,
+  "scale": 2.4,
+  "octaves": 5,
+  "warp": 0.8,
+  "layers": 3,
+  "sunX": 0.8,
+  "sunY": 0.18,
+  "width": 1280,
+  "height": 720
+}
